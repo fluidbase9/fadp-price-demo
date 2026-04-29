@@ -1,0 +1,20 @@
+{
+  "name": "fadp-price-demo",
+  "version": "1.0.0",
+  "description": "Demo: FADP-gated crypto price API with AI agent auto-pay — powered by Fluid Wallet",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "agent": "node agent.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.0.3",
+    "fluid-fadp": "^1.0.0",
+    "@fluidwallet/fluid-ticker": "^1.0.0"
+  },
+  "keywords": ["fadp", "fluid-wallet", "crypto-prices", "ai-agent", "http-402"],
+  "license": "MIT",
+  "author": "Fluid Wallet <dev@fluidnative.com>"
+}
